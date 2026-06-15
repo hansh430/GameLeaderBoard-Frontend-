@@ -1,0 +1,19 @@
+body {
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-container {
+    min-height: 90vh;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
